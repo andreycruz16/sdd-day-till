@@ -4,7 +4,7 @@ description: "Actionable task list for Day Till Core App implementation"
 
 # Tasks: Day Till Core App - Countdown Management
 
-**Input**: Design documents from `specs/001-day-till-app/`  
+**Input**: Design documents from `specs/001-day-till-app/`
 **Prerequisites**: plan.md (required), spec.md (required for user stories)
 
 **Organization**: Tasks are grouped by user story to enable independent implementation and testing of each story. Each phase represents a complete, independently deliverable increment.
