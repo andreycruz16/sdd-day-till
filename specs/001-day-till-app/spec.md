@@ -1,8 +1,8 @@
 # Feature Specification: Day Till Core App - Countdown Management
 
-**Feature Branch**: `001-day-till-app`  
-**Created**: 2026-04-16  
-**Status**: Draft  
+**Feature Branch**: `001-day-till-app`
+**Created**: 2026-04-16
+**Status**: Draft
 **Input**: User description: "Flutter mobile app for tracking upcoming events and birthdays with offline-first countdown management, reminder configuration, filtering, and optional AI-assisted Smart Add"
 
 ## User Scenarios & Testing
